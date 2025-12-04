@@ -1,0 +1,8 @@
+{
+  "name": "Digital Tears",
+  "description": "A poetic, interactive interface visualizing digital burnout. Face detection triggers tears of file icons that accumulate into a mountain of work.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
